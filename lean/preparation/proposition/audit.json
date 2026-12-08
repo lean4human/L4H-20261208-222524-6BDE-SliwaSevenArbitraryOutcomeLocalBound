@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "K = 2 is included and is the binary case of Appendix B.",
+      "clause": "outcomes-and-residues",
+      "conclusion": "The function assigns a natural-valued Bell expression to each assignment.",
+      "definitions": "The three lower-case residues encode A₁, B₁, C₁. The three upper-case residues encode A₂, B₂, C₂. With K ≥ 2, ZMod.val returns the representative in {0,…,K−1}.",
+      "dependencies": "Mathlib ZMod supplies modular arithmetic, and Eq. (2) supplies the bracket convention.",
+      "hypotheses": "There are three parties and two K-outcome measurement choices per party.",
+      "nonvacuity": "The all-zero tuple is an admissible deterministic response table for every K.",
+      "quantifiers": "The six values range independently for each integer K ≥ 2.",
+      "scope_and_credit": "The output and bracket conventions are given in §II of the paper by Basile Grandjean, Yeong-Cherng Liang, Jean-Daniel Bancal, Nicolas Brunner and Nicolas Gisin.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The all-zero tuple gives 2(K−1) from the shifted first-setting sum and 4(K−1) from the shifted second-setting sums.",
+      "clause": "appendix-b-expression",
+      "conclusion": "The expression agrees term for term with the deterministic value of (B1).",
+      "definitions": "The pure-setting coefficients are 2, 2, 1 and 3, 1, 1. The two displayed mixed brackets contribute three distinct party permutations each, as required by the symmetry notation in Appendices A and B.",
+      "dependencies": "Eq. (2) reduces expected residues to least nonnegative residues for deterministic outputs.",
+      "hypotheses": "All additions, negations and shifts by one take place in ZMod K before taking val. Bracket values and weights are added in ℕ.",
+      "nonvacuity": "Each tuple yields one value, and the all-zero tuple realizes the claimed bound.",
+      "quantifiers": "The twelve bracket contributions are evaluated for each deterministic response table at fixed K.",
+      "scope_and_credit": "Appendix B, Eq. (B1), p. 5. Śliwa supplies the binary inequality cited in [46]. The five paper authors supply its arbitrary-output generalization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The natural subtraction K−1 agrees with integer subtraction on K ≥ 2. At K = 2 the minimum is 6.",
+      "clause": "sharp-local-minimum",
+      "conclusion": "The minimum of (B1) in the local theory equals 6(K−1).",
+      "definitions": "IsLeast asserts membership of 6(K−1) in the range and a lower bound against every element of that range.",
+      "dependencies": "§II, fact 1 and footnote 1 give the convex-hull reduction. The frozen Target.lean imports Mathlib.Data.ZMod.Basic.",
+      "hypotheses": "Linearity on the convex hull of deterministic local strategies identifies the local minimum with the deterministic minimum.",
+      "nonvacuity": "The all-zero local strategy attains equality for every K.",
+      "quantifiers": "The proposition holds for every K : ℕ satisfying 2 ≤ K.",
+      "scope_and_credit": "The local-bound clause of the 2012 Appendix B conjecture is fixed here. The facet property of (B1) and the main-text facet conjecture are independent targets.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b1130e8bfd92ffae9fc9ce1741e01cb7cf7c60ed7bc1450e9a53d1904f213d4c",
+  "repository": "lean4human/L4H-20261208-222524-6BDE-SliwaSevenArbitraryOutcomeLocalBound",
+  "reviewer_operation": "site-review-K6dOKUkgnK-M9aiJRKg86T6KI3LsKqQAWj0tYEvyDOA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Appendix B gives the inequality and the exact proposed local bound. Its permutation notation, Eq. (2), and §II fact 1 and footnote 1 determine every term and identify the minimum over the local polytope with the minimum over deterministic response tables. The source conjecture sentence distinguishes the local bound and facet property. The frozen text and Lean record the complete local-bound clause.",
+  "source_digest": "0a9da1bc9daf5b6075da7871db3ef5638687c49ef5a579e41c7f27769b6c5d82",
+  "target_id": "proposition"
+}
