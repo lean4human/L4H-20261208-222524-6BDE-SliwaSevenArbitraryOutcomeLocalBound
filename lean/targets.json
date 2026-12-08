@@ -24,6 +24,30 @@
           "value": "统一的精确局域下界确定了这族三方贝尔泛函在任意输出数下的经典基准，并为研究其面定义性提供有效性条件。"
         }
       },
+      "review": {
+        "boundary_cases": "K = 2 is included. The lower limit on K makes the residue convention and natural subtraction exact.",
+        "correspondence": {
+          "conclusion": "The value 6(K−1) is attained and bounds the Bell expression below on the full local polytope.",
+          "correspondence": "The twelve deterministic terms match the permuted expansion of (B1). A linear functional on the convex hull has the same minimum on the deterministic generators.",
+          "definitions": "Eq. (2) defines the expected residue. For a deterministic local response the expectation becomes ZMod.val. Appendix A gives the party-permutation convention.",
+          "hypotheses": "Every K ≥ 2, with two settings per party and all six outputs ranging independently in ZMod K.",
+          "reviewer": "site-review-K6dOKUkgnK-M9aiJRKg86T6KI3LsKqQAWj0tYEvyDOA",
+          "scope": "The local-bound clause of (B1), Appendix B.",
+          "source_statement": "Appendix B, Eq. (B1), pp. 5–6 of arXiv:1204.3829v2 asks whether the sharp local bound is 6(K−1) for general K."
+        },
+        "dependencies": "Mathlib.Data.ZMod.Basic, paper §II Eq. (2), fact 1 and footnote 1, and Appendices A and B.",
+        "domains": "Three parties, two settings and K outcomes per setting. The six residues lie in ZMod K and the evaluated expression is natural-valued.",
+        "evidence": {
+          "audit_sha256": "30cea3026ead01a4d6c94c6a649cb20f9efc4144cdc965c3678c04f480a93665",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b1130e8bfd92ffae9fc9ce1741e01cb7cf7c60ed7bc1450e9a53d1904f213d4c"
+        },
+        "nonvacuity": "For every permitted K, the all-zero tuple is a strategy whose value is 6(K−1).",
+        "preparer": "site-publication-9e3f69f40d377c44e386a0cbc5a5e50da3a467f4",
+        "reviewer": "site-review-K6dOKUkgnK-M9aiJRKg86T6KI3LsKqQAWj0tYEvyDOA",
+        "source_sha256": "0a9da1bc9daf5b6075da7871db3ef5638687c49ef5a579e41c7f27769b6c5d82",
+        "target_digest": "7831d09fb97b952106ec7114450148995efb3c58a75de34adbed44ec61591f09"
+      },
       "source": {
         "authors": [
           "Basile Grandjean",
@@ -38,7 +62,7 @@
         "revision": "9e3f69f40d377c44e386a0cbc5a5e50da3a467f4",
         "sha256": "0a9da1bc9daf5b6075da7871db3ef5638687c49ef5a579e41c7f27769b6c5d82"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7831d09fb97b952106ec7114450148995efb3c58a75de34adbed44ec61591f09"
     }
   }
