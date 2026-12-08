@@ -9,5 +9,37 @@
   "harness_revision": "37a30f9844354f84a03ea53e59afca8da5f730cf",
   "repository": "lean4human/L4H-20261208-222524-6BDE-SliwaSevenArbitraryOutcomeLocalBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $K\\ge 2$, prove that the local bound of the arbitrary-output generalization of Śliwa’s seventh Bell inequality (B1) is exactly $6(K-1)$. For deterministic strategies set $S=a+b+c$ and $T=A+B+C$ and expand the party permutations in (B1) to obtain\n\n$$\\begin{aligned}\nJ_K={}&2[S]_K+2[-S-1]_K+[-S]_K\\\\\n&+3[-T-1]_K+[T-1]_K+[T]_K\\\\\n&+[-A+b+c]_K+[-B+a+c]_K+[-C+a+b]_K\\\\\n&+[-a+B+C]_K+[-b+A+C]_K+[-c+A+B]_K.\n\\end{aligned}$$\n\nProve\n\n$$\\min_{a,b,c,A,B,C\\in\\mathbb Z/K\\mathbb Z} J_K(a,b,c,A,B,C)=6(K-1).$$\n\nThis asserts both the lower bound for every deterministic strategy and the existence of a strategy attaining it.",
+          "title": "Śliwa’s seventh Bell inequality with arbitrarily many outcomes: the sharp local bound",
+          "value": "A uniform sharp local bound fixes the classical benchmark for this family of tripartite Bell functionals for every number of outcomes, and supplies the validity part needed to study its facet property."
+        },
+        "zh": {
+          "statement": "证明对每个整数 $K\\ge 2$，Śliwa 第七个贝尔不等式推广到任意输出数后，式 (B1) 的局域下界恰为 $6(K-1)$。对确定性策略令 $S=a+b+c$、$T=A+B+C$，将式 (B1) 中的参与方置换项完全展开，得到\n\n$$\\begin{aligned}\nJ_K={}&2[S]_K+2[-S-1]_K+[-S]_K\\\\\n&+3[-T-1]_K+[T-1]_K+[T]_K\\\\\n&+[-A+b+c]_K+[-B+a+c]_K+[-C+a+b]_K\\\\\n&+[-a+B+C]_K+[-b+A+C]_K+[-c+A+B]_K.\n\\end{aligned}$$\n\n证明\n\n$$\\min_{a,b,c,A,B,C\\in\\mathbb Z/K\\mathbb Z} J_K(a,b,c,A,B,C)=6(K-1).$$\n\n亦即对每个确定性策略均成立该下界，且存在达到该下界的策略。",
+          "title": "Śliwa 第七个贝尔不等式的任意输出数推广：精确局域下界",
+          "value": "统一的精确局域下界确定了这族三方贝尔泛函在任意输出数下的经典基准，并为研究其面定义性提供有效性条件。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Basile Grandjean",
+          "Yeong-Cherng Liang",
+          "Jean-Daniel Bancal",
+          "Nicolas Brunner",
+          "Nicolas Gisin"
+        ],
+        "locator": "Appendix B, equation (B1), pp. 5–6 (PDF pp. 5–6), with the conjecture sentence on p. 6: “We conjecture that both the local bound and the facet-defining property of inequality (B1) hold for general K.” Local-bound clause.",
+        "path": "README.md",
+        "prior_credit": "The five authors give the symmetric generalization of Śliwa’s seventh inequality [46], report numerical verification of the local bound for K ≤ 8, and observe that the all-zero deterministic strategy attains 6(K−1) for every K. They conjecture the general-K lower bound and facet property on p. 6. This entry fixes the local-bound clause. TrureTuring subsequently formalizes the sharp deterministic minimum via the fixed declaration cited below.",
+        "revision": "9e3f69f40d377c44e386a0cbc5a5e50da3a467f4",
+        "sha256": "0a9da1bc9daf5b6075da7871db3ef5638687c49ef5a579e41c7f27769b6c5d82"
+      },
+      "state": "preparing",
+      "target_digest": "7831d09fb97b952106ec7114450148995efb3c58a75de34adbed44ec61591f09"
+    }
+  }
 }
